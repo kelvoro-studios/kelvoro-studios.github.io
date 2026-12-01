@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelvoro Studios – Mobile & PC games from Karachi</title>
+<meta name="description" content="Kelvoro Studios makes Drop Zone, an offline 3D battle royale for Android and Windows, and Ludo Mehal.">
+<style>
+  :root { --bg:#0c0e12; --panel:#151922; --line:#232a36; --text:#e8ecf2; --muted:#9aa6b8; --accent:#ff8c1a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:var(--accent); }
+  header { border-bottom:1px solid var(--line); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  nav { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .brand { font-weight:800; letter-spacing:.08em; font-size:18px; color:var(--text); text-decoration:none; }
+  .brand span { color:var(--accent); }
+  nav .links a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:15px; }
+  .hero { padding:48px 0 24px; }
+  .hero h1 { font-size:clamp(28px,5vw,44px); line-height:1.15; margin:0 0 12px; }
+  .hero p { color:var(--muted); max-width:620px; margin:0; }
+  .game { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin:32px 0; }
+  .game img.banner { width:100%; display:block; }
+  .game .body { padding:24px; }
+  .game h2 { margin:0 0 6px; font-size:28px; }
+  .tags { color:var(--muted); font-size:14px; margin-bottom:14px; }
+  .btns { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 6px; }
+  .btn { display:inline-block; padding:12px 18px; border-radius:10px; background:var(--accent); color:#111; font-weight:700; text-decoration:none; }
+  .btn.alt { background:transparent; color:var(--text); border:1px solid var(--line); }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin-top:18px; }
+  .shots img { width:100%; border-radius:8px; display:block; border:1px solid var(--line); }
+  ul.feat { padding-left:20px; margin:10px 0; }
+  ul.feat li { margin:3px 0; }
+  .soon { padding:24px; }
+  footer { border-top:1px solid var(--line); color:var(--muted); font-size:14px; padding:24px 0 40px; margin-top:40px; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">KELVORO <span>STUDIOS</span></a>
+      <div class="links"><a href="#games">Games</a><a href="/drop-zone/privacy/">Privacy</a><a href="mailto:kelvorostudios@gmail.com">Contact</a></div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Games made in Karachi, for players everywhere.</h1>
+    <p>Kelvoro Studios is a small independent studio making mobile and PC games that run well on every phone — even without internet.</p>
+  </section>
+
+  <section id="games">
+    <article class="game" id="drop-zone">
+      <img class="banner" src="img/dropzone-banner.jpg" alt="Drop Zone – offline battle royale">
+      <div class="body">
+        <h2>Drop Zone</h2>
+        <div class="tags">Offline 3D battle royale · Android &amp; Windows · Rated 18+</div>
+        <p>Jump from the plane, parachute onto the island, grab weapons and gear, and fight up to 49 smart bots to be the last one standing. No internet needed.</p>
+        <ul class="feat">
+          <li>Battle Royale with 30 or 50 players, Team Deathmatch and a training range</li>
+          <li>Rifles, SMGs, sniper rifles with 2x / 4x / 8x scopes, grenades</li>
+          <li>Drive jeeps, cars, humvees, motorbikes and boats</li>
+          <li>Sign in with Google Play Games to keep your progress in the cloud</li>
+        </ul>
+        <div class="btns">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.kelvorostudios.dropzone">Get it on Google Play</a>
+          <a class="btn alt" href="https://kelvorostudios.itch.io/drop-zone">Windows (itch.io)</a>
+          <a class="btn alt" href="/drop-zone/privacy/">Privacy policy</a>
+        </div>
+        <div class="shots">
+          <img src="img/shot-1_parachute.jpg" alt="Parachuting onto the island" loading="lazy">
+          <img src="img/shot-2_loot.jpg" alt="Military base" loading="lazy">
+          <img src="img/shot-3_sniper.jpg" alt="Sniper scope" loading="lazy">
+          <img src="img/shot-4_drive.jpg" alt="Driving a jeep" loading="lazy">
+        </div>
+      </div>
+    </article>
+
+    <article class="game soon" id="ludo-mehal">
+      <h2>Ludo Mehal</h2>
+      <div class="tags">Classic Ludo with a royal palace look · Android · Coming soon</div>
+      <p>Play Ludo against friends or smart computer players, with beautiful boards and fair dice.</p>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 Kelvoro Studios · Karachi, Pakistan · <a href="mailto:kelvorostudios@gmail.com">kelvorostudios@gmail.com</a> · <a href="/drop-zone/privacy/">Privacy policy</a>
+  </div>
+</footer>
+</body>
+</html>
