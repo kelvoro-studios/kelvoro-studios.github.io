@@ -8,6 +8,7 @@
 <meta property="og:title" content="Drop Zone – offline battle royale by Kelvoro Studios">
 <meta property="og:description" content="Parachute in, loot up, last one standing wins. Free, offline, 72 MB.">
 <meta property="og:image" content="https://kelvoro-studios.github.io/img/hero.jpg">
+<link rel="canonical" href="https://kelvoro-studios.github.io/">
 <link rel="icon" href="img/dropzone-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -108,6 +109,20 @@
     .hero .logo{animation:drop 1.4s cubic-bezier(.2,.7,.2,1) both}
     @keyframes drop{from{transform:translateY(-60px);opacity:0}to{transform:none;opacity:1}}
   }
+
+  /* help + contact */
+  .help{background:var(--olive);padding:84px 0}
+  .help details{max-width:780px}
+  .help details{border-top:1px solid rgba(201,185,138,.3);padding:4px 0}
+  .help details:last-child{border-bottom:1px solid rgba(201,185,138,.3)}
+  .help summary{cursor:pointer;font-weight:600;padding:14px 0}
+  .help details p{margin:0 0 18px;color:#ddd5bd;max-width:38em}
+  .contact{padding:84px 0}
+  .contact .intro{max-width:36em;margin:0 0 34px;color:#ddd5bd}
+  .contact dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:34px 48px;margin:0}
+  .contact dt{font:700 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:6px}
+  .contact dd{margin:0;color:#ddd5bd}
+  .contact dd a{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -118,7 +133,8 @@
     <ul>
       <li><a href="#drop-zone">Drop Zone</a></li>
       <li><a href="#studio">Studio</a></li>
-      <li><a href="mailto:kelvorostudios@gmail.com">Contact</a></li>
+      <li><a href="#help">Help</a></li>
+        <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
@@ -188,6 +204,34 @@
         <h3>Ludo Mehal</h3>
         <p>Classic Ludo in a royal palace, with fair dice, smart computer players and seven 3D boards. For Android.</p>
       </aside>
+    </div>
+  </section>
+  <hr class="path">
+
+  <section class="help" id="help">
+    <div class="wrap faq">
+      <h2>Questions players ask</h2>
+      <details><summary>Is Drop Zone free?</summary><p>Yes. The Android version is free and shows ads between matches. You can also choose to watch a video for a reward. The Windows version has no ads.</p></details>
+      <details><summary>Do I need the internet to play?</summary><p>No. Matches are against bots on your own device. You only need a connection to download the game, sign in to Google Play Games, load ads or check for updates.</p></details>
+      <details><summary>How do I keep my progress on a new phone?</summary><p>Sign in with Google Play Games in the game's settings. Your level, XP and unlocks are saved to your own Google account and come back when you sign in on the new phone.</p></details>
+      <details><summary>Who is it for?</summary><p>Drop Zone is a shooting game rated 18+ on Google Play. It is not made for children.</p></details>
+      <details><summary>The game crashed or lags. What should I do?</summary><p>Update to the newest version first. If it still happens, <a href="mailto:kelvorostudios@gmail.com?subject=Drop%20Zone%20bug%20report">email us</a> your phone model, your Android version and what you were doing.</p></details>
+      <details><summary>How do I delete my data?</summary><p>Follow the steps on the <a href="/drop-zone/delete-data/">delete your data</a> page, or email us and we will help.</p></details>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="intro">Email is the best way to reach us. Every message goes to <a href="mailto:kelvorostudios@gmail.com">kelvorostudios@gmail.com</a>.</p>
+      <dl>
+        <div><dt>Player support</dt><dd>Bugs, crashes and lost progress. <a href="mailto:kelvorostudios@gmail.com?subject=Drop%20Zone%20support">Get help by email</a></dd></div>
+        <div><dt>Ideas and feedback</dt><dd>Tell us what would make you play one more match. <a href="mailto:kelvorostudios@gmail.com?subject=Drop%20Zone%20feedback">Send feedback</a></dd></div>
+        <div><dt>Privacy and data</dt><dd>Questions about your data or deleting it. <a href="mailto:kelvorostudios@gmail.com?subject=Privacy%20question">Ask about privacy</a></dd></div>
+        <div><dt>Press and business</dt><dd>Videos, reviews and partnerships. <a href="mailto:kelvorostudios@gmail.com?subject=Business%20enquiry">Write to the studio</a></dd></div>
+        <div><dt>Studio</dt><dd>Kelvoro Studios<br>Karachi, Pakistan</dd></div>
+        <div><dt>Get the game</dt><dd><a href="https://play.google.com/store/apps/details?id=com.kelvorostudios.dropzone">Google Play</a><br><a href="https://kelvorostudios.itch.io/drop-zone">itch.io (Windows)</a></dd></div>
+      </dl>
     </div>
   </section>
 </main>
