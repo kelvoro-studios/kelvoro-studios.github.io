@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kelvoro Studios – Drop Zone and other games from Karachi</title>
-<meta name="description" content="Kelvoro Studios makes Drop Zone, a free offline battle royale for Android and Windows that runs on any phone.">
+<meta name="description" content="Kelvoro Studios makes Drop Zone, a free offline battle royale for Android and Windows, and Ludo Mehal, an offline Ludo game coming soon.">
 <meta property="og:title" content="Drop Zone – offline battle royale by Kelvoro Studios">
 <meta property="og:description" content="Parachute in, loot up, last one standing wins. Free, offline, 72 MB.">
 <meta property="og:image" content="https://kelvoro-studios.github.io/img/hero.jpg">
@@ -95,13 +95,13 @@
   }
   @media (max-width:860px){
     .brief .wrap,.studio-sec .wrap{grid-template-columns:1fr;gap:36px}
-    .nav ul{gap:18px}
+    .nav ul{gap:14px}
     .hero::after{background:linear-gradient(0deg,rgba(28,34,21,.96) 0%,rgba(28,34,21,.6) 55%,rgba(28,34,21,.2) 100%)}
     .shots header{display:block}
     .shots header p{margin-top:6px}
   }
   @media (max-width:520px){
-    .nav ul li:not(:last-child){display:none}
+    .nav ul li:not(:last-child):not(:nth-child(2)){display:none}
     .kit{grid-template-columns:1fr}
     .hero .logo{width:110px}
   }
@@ -132,6 +132,7 @@
     <a class="studio" href="/">Kelvoro <b>Studios</b></a>
     <ul>
       <li><a href="#drop-zone">Drop Zone</a></li>
+      <li><a href="/ludo-mehal/">Ludo Mehal</a></li>
       <li><a href="#studio">Studio</a></li>
       <li><a href="#help">Help</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -202,7 +203,9 @@
       <aside class="next" aria-label="Next game">
         <span class="tag">Coming soon</span>
         <h3>Ludo Mehal</h3>
-        <p>Classic Ludo in a royal palace, with fair dice, smart computer players and seven 3D boards. For Android.</p>
+        <a href="/ludo-mehal/"><img src="img/ludo/match.jpg" alt="A Ludo Mehal match" loading="lazy" style="width:200px;border-radius:10px;margin:8px 0 14px"></a>
+        <p>Offline Ludo with fair dice, computer players, tournaments and seven boards. For Android.</p>
+        <p style="margin-top:14px"><a href="/ludo-mehal/">See Ludo Mehal</a></p>
       </aside>
     </div>
   </section>
