@@ -6,8 +6,8 @@
 <title>Kelvoro Studios – Drop Zone and other games from Karachi</title>
 <meta name="description" content="Kelvoro Studios makes Drop Zone, a free offline battle royale for Android and Windows, and Ludo Mehal, an offline Ludo game for Android. One Simple Job is coming soon.">
 <meta property="og:title" content="Drop Zone – offline battle royale by Kelvoro Studios">
-<meta property="og:description" content="Parachute in, loot up, last one standing wins. Free to play, offline, for Android and Windows.">
-<meta property="og:image" content="https://kelvoro-studios.github.io/img/hero.jpg">
+<meta property="og:description" content="Version 2.3: every gun handles differently, smarter enemies, fists and gun strikes. Free and offline.">
+<meta property="og:image" content="https://kelvoro-studios.github.io/img/dz23/hero.jpg">
 <link rel="canonical" href="https://kelvoro-studios.github.io/">
 <link rel="icon" href="img/dropzone-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,9 +41,9 @@
 
   /* hero: the drop */
   .hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;overflow:hidden;background:#6f7d86}
-  .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+  .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:54% 20%}
   .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,34,21,.92) 0%,rgba(28,34,21,.55) 42%,rgba(28,34,21,0) 70%),linear-gradient(0deg,rgba(28,34,21,.95) 0%,rgba(28,34,21,0) 38%)}
-  .hero .wrap{position:relative;z-index:2;padding-bottom:72px;width:100%}
+  .hero .wrap{position:relative;z-index:2;padding-top:96px;padding-bottom:72px;width:100%}
   .hero .logo{width:150px;margin-bottom:18px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.45))}
   h1{font:400 clamp(48px,8.6vw,112px)/.92 "Saira Stencil One",sans-serif;margin:0 0 20px;max-width:9.5ch;color:var(--sand);text-shadow:0 4px 30px rgba(0,0,0,.35)}
   .lede{font-size:clamp(18px,2vw,21px);max-width:34em;margin:0 0 30px;color:#e9e2cc}
@@ -56,6 +56,23 @@
 
   /* drop-zone marker strip: the one structural device, it is a real flight path */
   .path{border-top:2px dashed rgba(201,185,138,.35);margin:0}
+
+  .new{margin:0 0 14px}
+  .new a{display:inline-block;font:700 17px/1 "Barlow Condensed",sans-serif;letter-spacing:.02em;color:#1a1a12;background:var(--khaki);padding:8px 12px;border-radius:4px;text-decoration:none}
+  .new a:hover{background:var(--sand)}
+
+  /* new version */
+  .news{padding:84px 0 76px}
+  .news .intro{margin:-8px 0 32px;color:var(--khaki)}
+  .cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:28px 22px}
+  .cards li{grid-column:span 2}
+  .cards li.wide{grid-column:span 3}
+  .cards img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+  .cards h3{font:700 24px/1.15 "Barlow Condensed",sans-serif;margin:16px 0 6px;color:var(--sand)}
+  .cards p{margin:0;color:#ddd5bd;font-size:17px}
+  .also{margin:36px 0 0;max-width:44em;color:#ddd5bd}
+  @media (max-width:860px){.cards{grid-template-columns:1fr 1fr}.cards li{grid-column:span 1}.cards li.wide{grid-column:span 2}}
+  @media (max-width:520px){.cards{grid-template-columns:1fr}.cards li,.cards li.wide{grid-column:auto}}
 
   /* what you get */
   .brief{background:var(--olive);padding:88px 0}
@@ -90,7 +107,7 @@
   /* wide screens: the drop sits to the right of the headline, never behind it */
   @media (min-width:861px){
     .hero{background:var(--olive-deep)}
-    .hero>img{left:34%;width:66%;object-position:42% 45%}
+    .hero>img{left:34%;width:66%;object-position:58% 40%}
     .hero::after{background:linear-gradient(90deg,var(--olive-deep) 0%,var(--olive-deep) 33%,rgba(28,34,21,.55) 45%,rgba(28,34,21,0) 62%),linear-gradient(0deg,rgba(28,34,21,.9) 0%,rgba(28,34,21,0) 30%)}
   }
   @media (max-width:860px){
@@ -143,18 +160,34 @@
 
 <main>
   <section class="hero" aria-label="Drop Zone">
-    <img src="img/hero.jpg" alt="A player parachuting towards the island in Drop Zone">
+    <img src="img/dz23/hero.jpg" alt="A soldier in Drop Zone firing a sniper rifle, flame at the barrel">
     <div class="wrap">
       <img class="logo" src="img/dropzone-logo.png" alt="Drop Zone">
+      <p class="new"><a href="#new">Version 2.3 is out</a></p>
       <h1>Jump. Loot. Survive.</h1>
-      <p class="lede">Drop Zone is a free battle royale you can play anywhere — no internet needed. Parachute onto the island, grab gear and outlast 49 bots that flank, take cover and throw grenades.</p>
+      <p class="lede">Drop Zone is a free battle royale you can play anywhere, with no internet. Parachute onto the island, grab gear and outlast up to 49 enemies that flank you, hide behind cover and throw grenades.</p>
       <div class="actions">
         <a class="play" href="https://play.google.com/store/apps/details?id=com.kelvorostudios.dropzone">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16-9.4c.4-.2.4-.9 0-1.1l-16-9.4c-.4-.3-.9 0-.9.5z"/></svg>
           Get it on Google Play
         </a>
-        <a class="ghost" href="https://kelvorostudios.itch.io/drop-zone">Play on Windows</a>
+        <a class="ghost" href="#new">See what's new</a>
       </div>
+    </div>
+  </section>
+
+  <section class="news" id="new" aria-labelledby="new-title">
+    <div class="wrap">
+      <h2 id="new-title">New in 2.3</h2>
+      <p class="intro">The biggest update so far, out since 31 December 2026.</p>
+      <ul class="cards">
+        <li class="wide"><img src="img/dz23/shotgun.jpg" alt="Firing a shotgun, flame at the barrel" loading="lazy"><h3>Every gun is its own</h3><p>Each gun is held, carried, fired and kicks in its own way. The barrel lifts in front of a wall, and you hear your breathing: rest a moment and your aim steadies.</p></li>
+        <li class="wide"><img src="img/dz23/punch.jpg" alt="A soldier throwing a punch" loading="lazy"><h3>Fists and gun strikes</h3><p>Out of ammo? Jab, cross and hook, or hit with the rifle butt. It works while you run, too.</p></li>
+        <li><img src="img/dz23/armour.jpg" alt="A soldier wearing the new helmet and vest" loading="lazy"><h3>New helmets and vests</h3><p>Three levels of each, and you can see them on your soldier.</p></li>
+        <li><img src="img/dz23/rain.jpg" alt="A town in the rain" loading="lazy"><h3>Rain and fire</h3><p>Some matches are rainy and steps are harder to hear. Shoot a red fuel drum and it burns, then explodes.</p></li>
+        <li><img src="img/dz23/yard.jpg" alt="Walking up to the fountain in the lobby yard" loading="lazy"><h3>Walk around the lobby</h3><p>Leave the menu and try your moves in the yard before the match.</p></li>
+      </ul>
+      <p class="also">Also new: enemies that use cover and find their way through doors, teammates who call out enemies and share ammo, smoother running and side steps, a slide, and 12 camo looks.</p>
     </div>
   </section>
 
@@ -162,18 +195,18 @@
     <div class="wrap">
       <div>
         <h2>Built for every phone</h2>
-        <p>Big battle royales need fast internet. Drop Zone doesn't: once installed, it plays offline, so you can play on the bus or in a power cut. The Android download is about 700 MB and needs Android 8 or newer.</p>
-        <p>Sign in with Google Play Games and your level, unlocks and stats are saved to the cloud — change phones and pick up where you left off.</p>
+        <p>Big battle royales need fast internet. Drop Zone doesn't: once installed, it plays offline, so you can play on the bus or in a power cut. The Android download is about 750 MB and needs Android 8 or newer. Already have the game? The 2.3 update is only about 95 MB.</p>
+        <p>Sign in with Google Play Games and your level, unlocks and stats are saved to the cloud. Change phones and pick up where you left off.</p>
         <ul class="kit">
-          <li>30 or 50 player matches</li>
+          <li>Up to 50 players, solo or squads of four</li>
           <li>Team Deathmatch and training</li>
-          <li>Rifles, SMGs, 8x sniper scopes</li>
-          <li>Jeeps, bikes, humvees, boats</li>
-          <li>Swim, go prone, lean, vault</li>
+          <li>Rifles, SMGs, shotgun, 8x sniper scopes</li>
+          <li>Cars, trucks, motorbikes, boats</li>
+          <li>Slide, swim, climb, go prone</li>
           <li>Daily rewards and 35 levels</li>
         </ul>
       </div>
-      <figure><img src="img/town.jpg" alt="A town on the Drop Zone island" loading="lazy"></figure>
+      <figure><img src="img/dz23/lobby.jpg" alt="The Drop Zone lobby with your soldier and the match modes" loading="lazy"></figure>
     </div>
   </section>
 
@@ -181,14 +214,14 @@
     <div class="wrap">
       <header>
         <h2 id="shots-title">On your phone</h2>
-        <p>Real screenshots with the touch controls you'll use — move, aim and fire at the same time.</p>
+        <p>Real pictures from version 2.3. You can move, resize and fade every touch button.</p>
       </header>
     </div>
     <div class="reel" tabindex="0" aria-label="Drop Zone screenshots, scroll sideways">
-      <img src="img/shot-1_parachute.jpg" alt="Parachuting onto the island" loading="lazy">
-      <img src="img/shot-2_loot.jpg" alt="Looting a military base" loading="lazy">
-      <img src="img/shot-3_sniper.jpg" alt="Aiming through an 8x sniper scope" loading="lazy">
-      <img src="img/shot-4_drive.jpg" alt="Driving a jeep" loading="lazy">
+      <img src="img/dz23/parachute.jpg" alt="Parachuting onto the island at sunset" loading="lazy">
+      <img src="img/dz23/squad.jpg" alt="A squad fight between containers at the military base" loading="lazy">
+      <img src="img/dz23/village.jpg" alt="Walking into a village with the touch controls" loading="lazy">
+      <img src="img/dz23/forest.jpg" alt="Hunting the last enemies in the forest" loading="lazy">
     </div>
   </section>
 
@@ -224,7 +257,8 @@
   <section class="help" id="help">
     <div class="wrap faq">
       <h2>Questions players ask</h2>
-      <details><summary>Is Drop Zone free?</summary><p>Yes. The Android version is free to play and shows ads after matches and menu pages. You can also choose to watch a video for a reward, and there are optional purchases in the shop. The Windows version has no ads.</p></details>
+      <details><summary>Is Drop Zone free?</summary><p>Yes. The Android version is free to play and shows ads: a banner in the lobby and a full-screen ad after matches and menu pages. You can also choose to watch a video for a reward, and there are optional purchases in the shop. The Windows version has no ads.</p></details>
+      <details><summary>Is version 2.3 on Windows too?</summary><p>Not yet. The Windows download on itch.io is still the older version 1.10. Version 2.3 is on Android.</p></details>
       <details><summary>Do I need the internet to play?</summary><p>No. Matches are against bots on your own device. You only need a connection to download the game, sign in to Google Play Games, load ads or check for updates.</p></details>
       <details><summary>How do I keep my progress on a new phone?</summary><p>Sign in with Google Play Games in the game's settings. Your level, XP and unlocks are saved to your own Google account and come back when you sign in on the new phone.</p></details>
       <details><summary>Who is it for?</summary><p>Drop Zone is a shooting game rated 18+ on Google Play. It is not made for children.</p></details>
@@ -243,7 +277,7 @@
         <div><dt>Privacy and data</dt><dd>Questions about your data or deleting it. <a href="mailto:kelvorostudios@gmail.com?subject=Privacy%20question">Ask about privacy</a></dd></div>
         <div><dt>Press and business</dt><dd>Videos, reviews and partnerships. <a href="mailto:kelvorostudios@gmail.com?subject=Business%20enquiry">Write to the studio</a></dd></div>
         <div><dt>Studio</dt><dd>Kelvoro Studios<br>Karachi, Pakistan</dd></div>
-        <div><dt>Get the game</dt><dd><a href="https://play.google.com/store/apps/details?id=com.kelvorostudios.dropzone">Google Play</a><br><a href="https://kelvorostudios.itch.io/drop-zone">itch.io (Windows)</a><br><a href="https://play.google.com/store/apps/details?id=com.kelvorostudios.ludomahal">Ludo Mehal on Google Play</a></dd></div>
+        <div><dt>Get the game</dt><dd><a href="https://play.google.com/store/apps/details?id=com.kelvorostudios.dropzone">Google Play</a><br><a href="https://kelvorostudios.itch.io/drop-zone">itch.io (Windows, older version 1.10)</a><br><a href="https://play.google.com/store/apps/details?id=com.kelvorostudios.ludomahal">Ludo Mehal on Google Play</a></dd></div>
       </dl>
     </div>
   </section>
