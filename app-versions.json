@@ -1,4 +1,5 @@
 {
   "drop_zone": {"required": 0, "latest": 106, "message": "Drop Zone 2.2 is here: ranks, kill cam, weekly challenges and night battles."},
+  "ludo_mehal": {"required": 7, "latest": 7, "message": ""},
   "one_simple_job": {"required": 6, "latest": 6, "message": ""}
 }
