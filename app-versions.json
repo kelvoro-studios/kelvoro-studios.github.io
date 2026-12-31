@@ -1,5 +1,5 @@
 {
   "drop_zone": {"required": 0, "latest": 107, "message": "Drop Zone 2.3 is here: real gun handling, smarter bots, punches and gun hits, new helmets and vests."},
-  "ludo_mehal": {"required": 7, "latest": 7, "message": ""},
+  "ludo_mehal": {"required": 7, "latest": 9, "message": "New look, Magic Ludo, daily challenges, a capture tracker and a fairer Hard level."},
   "one_simple_job": {"required": 6, "latest": 6, "message": ""}
 }

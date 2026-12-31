@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ludo Mehal – offline Ludo game for Android | Kelvoro Studios</title>
-<meta name="description" content="Ludo Mehal is an offline Ludo game for Android with fair dice, computer players, tournaments and seven boards. Free on Google Play.">
+<meta name="description" content="Ludo Mehal is an offline Ludo game for Android with fair dice, Magic Ludo, daily challenges, tournaments and seven boards. Free on Google Play.">
 <meta property="og:title" content="Ludo Mehal – offline Ludo by Kelvoro Studios">
 <meta property="og:description" content="Play vs computer, with family, or in tournaments. Free on Google Play.">
-<meta property="og:image" content="https://kelvoro-studios.github.io/img/ludo/match.jpg">
+<meta property="og:image" content="https://kelvoro-studios.github.io/img/ludo4/match.jpg">
 <link rel="canonical" href="https://kelvoro-studios.github.io/ludo-mehal/">
-<link rel="icon" href="/img/ludo/icon.png">
+<link rel="icon" href="/img/ludo4/icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root{--wine:#4a1626;--deep:#2a0c16;--gold:#e0b862;--ivory:#f7ecd5}
@@ -35,8 +35,16 @@
   .reel img{border-radius:14px}
   details{border-top:1px solid rgba(224,184,98,.35);max-width:760px}
   summary{cursor:pointer;font-weight:600;padding:14px 0}
+  .two{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center}
+  .two img{border-radius:18px;border:3px solid var(--gold)}
+  .two dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:6px 20px}
+  .two dt{font-weight:700;color:var(--gold)}
+  .two dd{margin:0}
+  .two ul{display:block}
+  .two li{margin-bottom:8px}
+  .second{margin-top:40px}
   footer{padding:30px 0 44px;font-size:15px}
-  @media (max-width:760px){.hero{grid-template-columns:1fr}}
+  @media (max-width:760px){.hero,.two{grid-template-columns:1fr}.two img{max-width:260px;margin:0 auto}}
 </style>
 </head>
 <body>
@@ -44,24 +52,45 @@
 <main>
   <div class="wrap hero">
     <div>
-      <img class="icon" src="/img/ludo/icon.png" alt="Ludo Mehal icon">
+      <img class="icon" src="/img/ludo4/icon.png" alt="Ludo Mehal icon">
       <h1>Ludo Mehal</h1>
-      <p>Classic Ludo with rich boards, fair dice and computer players. Play offline on your own, or pass the phone around the family.</p>
+      <p>Classic Ludo on carved wood and marble boards, with fair dice and computer players. Play offline on your own, or pass the phone around the family.</p>
       <p><a class="soon" href="https://play.google.com/store/apps/details?id=com.kelvorostudios.ludomahal" style="text-decoration:none">Get it on Google Play</a></p>
     </div>
-    <img class="shot" src="/img/ludo/match.jpg" alt="A four-player Ludo Mehal match on the Classic board" width="540" height="960">
+    <img class="shot" src="/img/ludo4/match.jpg" alt="A four-player Ludo Mehal match on the Classic board" width="540" height="960">
   </div>
+  <section class="magic">
+    <div class="wrap two">
+      <img src="/img/ludo4/magic.jpg" alt="A Magic Ludo match: arrow, dice and shield squares on the board" loading="lazy" width="540" height="960">
+      <div>
+        <h2>New: Magic Ludo</h2>
+        <p>Eight special squares change the race.</p>
+        <dl>
+          <dt>Arrows</dt><dd>Your token flies on to the next star.</dd>
+          <dt>Dice</dt><dd>You roll again.</dd>
+          <dt>Shield</dt><dd>Your token can't be captured until it moves.</dd>
+        </dl>
+        <h2 class="second">Your house rules</h2>
+        <p>Every family plays Ludo a little differently, so you can switch these on or off:</p>
+        <ul>
+          <li>Capture a token before your home lane opens. A padlock shows who still needs one.</li>
+          <li>A third 6 in a row takes your whole turn back.</li>
+          <li>Up to 3 tries to roll a 6 when none of your tokens are out.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
   <section class="alt">
     <div class="wrap">
       <h2>Ways to play</h2>
       <ul>
-        <li>Against 1 to 3 computer players: Easy, Medium or Hard</li>
+        <li>Against 1 to 3 computer players: Easy, Medium, Hard or Master</li>
+        <li>A new challenge every day</li>
         <li>Quick Ludo: first to bring 2 tokens home wins</li>
         <li>Pass &amp; Play for 2 to 4 people on one phone</li>
         <li>8-player knockout tournaments</li>
         <li>7 boards, 8 token styles and 6 dice styles</li>
-        <li>Daily rewards, missions and 14 achievements</li>
-        <li>Capture a token before you can enter your home lane</li>
+        <li>Daily rewards, missions, 14 achievements and a chest after every 3 wins</li>
         <li>A short lesson for new players</li>
       </ul>
     </div>
@@ -70,21 +99,20 @@
     <div class="wrap">
       <h2>Screenshots</h2>
       <div class="reel" tabindex="0" aria-label="Ludo Mehal screenshots, scroll sideways">
-        <img src="/img/ludo/home.jpg" alt="Home screen" loading="lazy" width="540" height="960">
-        <img src="/img/ludo/neon.jpg" alt="Neon Night board" loading="lazy" width="540" height="960">
-        <img src="/img/ludo/gold.jpg" alt="Golden Mehal board" loading="lazy" width="540" height="960">
-        <img src="/img/ludo/tournament.jpg" alt="Tournament bracket" loading="lazy" width="540" height="960">
-        <img src="/img/ludo/win.jpg" alt="Winner screen" loading="lazy" width="540" height="960">
-        <img src="/img/ludo/tutorial.jpg" alt="Lesson for new players" loading="lazy" width="540" height="960">
+        <img src="/img/ludo4/home.jpg" alt="Home screen" loading="lazy" width="540" height="960">
+        <img src="/img/ludo4/neon.jpg" alt="Neon Night board" loading="lazy" width="540" height="960">
+        <img src="/img/ludo4/gold.jpg" alt="Golden Mehal board" loading="lazy" width="540" height="960">
+        <img src="/img/ludo4/tournament.jpg" alt="Tournament bracket" loading="lazy" width="540" height="960">
+        <img src="/img/ludo4/win.jpg" alt="Winner screen" loading="lazy" width="540" height="960">
       </div>
     </div>
   </section>
   <section class="alt">
     <div class="wrap">
       <h2>Questions and answers</h2>
-      <details><summary>Are the dice fair?</summary><p>Yes. In normal matches every number has the same chance, for you and for the computer. The lesson for new players uses set rolls so it can teach each rule.</p></details>
+      <details><summary>Are the dice fair?</summary><p>Yes. In normal matches every number has the same chance, for you and for the computer, at every level. Harder levels only choose their moves better. During a match, tap the book to see how many sixes everyone has rolled. The lesson for new players uses set rolls so it can teach each rule.</p></details>
       <details><summary>Do I need the internet?</summary><p>No. You can play offline. Ads and reward videos need a connection.</p></details>
-      <details><summary>Are there ads?</summary><p>The game may show a full-screen ad after some matches, and optional videos you choose to watch for a reward. Players under 13 only get child-suitable, non-personalised ads.</p></details>
+      <details><summary>Are there ads?</summary><p>Yes. Players aged 13 and over may see a small banner on the home screen and at the top of a match, a full-screen ad after some matches, and optional videos you choose to watch for a reward. Players under 13 only get child-suitable, non-personalised ads.</p></details>
       <details><summary>Where is my progress saved?</summary><p>On your phone. Deleting the game or using Settings &gt; Delete my data removes it.</p></details>
       <details><summary>How do I get help?</summary><p>Email <a href="mailto:kelvorostudios@gmail.com?subject=Ludo%20Mehal">kelvorostudios@gmail.com</a> with your phone model and what happened.</p></details>
     </div>
